@@ -28,20 +28,3 @@ A minimal HTML and CSS project displaying four fanned-out Pokémon cards (Venusa
 | `#card2` | Blastoise | `18deg` | `2` | `6` |
 | `#card3` | Charizard | `27deg` | `3` | `7` |
 | `#card4` | Pikachu | `36deg` | `4` | `6` |
-
-## Getting Started
-
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
-   ```
-2. Open `popup_cards.html` in a web browser.
-
-## Customization
-
-- **Card images:** Replace the `src` and `alt` attributes inside `#card1`–`#card4` in `popup_cards.html`.
-- **Background image:** Replace the `background` URL on the `<body>` tag in `popup_cards.html`.
-- **Card size and corners:** Edit `width`, `height`, and `border-radius` on `.card` in `popup_cards.css`.
-- **Rotation and stacking:** Adjust the `rotate(...)` values, default `z-index`, and `:hover` `z-index` rules on `#card1`–`#card4` in `popup_cards.css`.
-- **Adding cards:** Add another `.card` `<div>` in `popup_cards.html` with a new ID and corresponding rotation, `z-index`, and `:hover` rules in `popup_cards.css`.
